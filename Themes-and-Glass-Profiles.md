@@ -42,6 +42,23 @@ reduced_transparency = false           # Favor high-opacity readable surfaces
 
 Custom profiles live in `~/.config/prism-term/themes/<name>.toml`. You do **not** need to repeat every color — set `base = "<preset>"` and override only what you want.
 
+### Bundled Sample Themes
+
+The repository ships ready-to-use sample profiles in [`themes/`](https://github.com/jarohull-ai/prism-term/tree/main/themes):
+
+| File | Profile | Vibe |
+| :--- | :--- | :--- |
+| `themes/dracula.toml` | **Dracula Glass** | Purple-tinted neon on deep charcoal |
+| `themes/nord.toml` | **Nord Frost** | Cool arctic blues with a soft glass sheen |
+| `themes/catppuccin-mocha.toml` | **Catppuccin Mocha** | Warm pastel mocha with muted accents |
+
+Copy them into your config directory:
+
+```bash
+mkdir -p ~/.config/prism-term/themes
+cp themes/*.toml ~/.config/prism-term/themes/
+```
+
 ### Minimal Override Example (`~/.config/prism-term/themes/ice-dense.toml`)
 
 ```toml
